@@ -1,0 +1,17 @@
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\bin\Debug\net8.0\ChatBotOdev.exe
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\bin\Debug\net8.0\ChatBotOdev.deps.json
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\bin\Debug\net8.0\ChatBotOdev.runtimeconfig.json
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\bin\Debug\net8.0\ChatBotOdev.dll
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\bin\Debug\net8.0\ChatBotOdev.pdb
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotOdev.csproj.AssemblyReference.cache
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotOdev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotOdev.AssemblyInfoInputs.cache
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotOdev.AssemblyInfo.cs
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotOdev.csproj.CoreCompileInputs.cache
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotO.7418FB78.Up2Date
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotOdev.dll
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\refint\ChatBotOdev.dll
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotOdev.pdb
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ChatBotOdev.genruntimeconfig.cache
+C:\Users\mozge\source\repos\ChatBotOdev\ChatBotOdev\obj\Debug\net8.0\ref\ChatBotOdev.dll
